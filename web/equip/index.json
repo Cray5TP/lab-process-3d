@@ -1,0 +1,38 @@
+[
+ {
+  "id": "afm",
+  "title": "AFM Atomic Force Microscope"
+ },
+ {
+  "id": "ellipso",
+  "title": "Spectroscopic Ellipsometry"
+ },
+ {
+  "id": "fib",
+  "title": "FIB Focused Ion Beam (SEM-equipped Dual-beam)"
+ },
+ {
+  "id": "fourpp-hall",
+  "title": "Four-point-probe sheet resistance + Hall measurement · Four-point Probe & Hall Effect"
+ },
+ {
+  "id": "inline-metrology",
+  "title": "Inline Metrology & Inspection"
+ },
+ {
+  "id": "sem",
+  "title": "SEM Scanning Electron Microscope"
+ },
+ {
+  "id": "tem",
+  "title": "TEM / STEM Transmission Electron Microscope"
+ },
+ {
+  "id": "xrd",
+  "title": "XRD X-ray Diffraction"
+ },
+ {
+  "id": "xrr",
+  "title": "XRR X-ray Reflectivity"
+ }
+]

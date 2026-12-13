@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><script src="data.js"></script>
+<style>
+.frame{width:1280px;height:640px;padding:64px 72px;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+h1{font:800 60px/1.04 Inter;letter-spacing:-.035em;margin:22px 0 20px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--haiku),var(--opus));-webkit-background-clip:text;color:transparent}
+p.sub{font:400 21px/1.45 Inter;color:var(--text-secondary);max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:600px}
+.stat{padding:22px 22px 24px;position:relative}
+.stat img{display:block;width:100%;border-radius:10px;border:1px solid var(--line)}
+.row{display:flex;gap:28px;margin-top:18px}
+.row div{flex:1}
+.big{font:700 44px/1 'JetBrains Mono';letter-spacing:-.04em}
+.lbl{font:500 14px/1.35 Inter;color:var(--text-secondary);margin-top:6px}
+.badge{position:absolute;bottom:24px;right:24px;font:600 12px 'JetBrains Mono';color:#0b0c0e;background:var(--haiku);padding:5px 9px;border-radius:6px}
+.note{font:400 13px/1.4 'JetBrains Mono';color:var(--text-tertiary);margin-top:14px}
+</style></head><body><div class="frame">
+<div>
+  <div class="eyebrow">lab-process-3d · three.js · MIT</div>
+  <h1>Look at the process step <em>from inside the chamber.</em></h1>
+  <p class="sub">Interactive 3D explainers for semiconductor and thin-film process steps and lab instruments. Cross-sections, atom zooms, step-by-step playback.</p>
+  <div class="chips">
+    <span class="chip"><span class="dot" style="background:var(--haiku)"></span>sputter <small>PVD</small></span>
+    <span class="chip"><span class="dot" style="background:var(--haiku)"></span>ALD <small>CVD</small></span>
+    <span class="chip"><span class="dot" style="background:var(--opus)"></span>XPS <small>analysis</small></span>
+    <span class="chip"><span class="dot" style="background:var(--opus)"></span>TEM <small>analysis</small></span>
+    <span class="chip"><span class="dot" style="background:var(--sonnet)"></span>litho <small>patterning</small></span>
+  </div>
+</div>
+<div class="card stat">
+  <img src="../../web/poster/sputter.jpg" alt="">
+  <div class="row">
+    <div><div class="big" id="a"></div><div class="lbl">3D scenes</div></div>
+    <div><div class="big" id="b"></div><div class="lbl">playable steps</div></div>
+    <div><div class="big" id="c"></div><div class="lbl">console errors</div></div>
+  </div>
+  <div class="note" id="n"></div>
+</div>
+</div>
+<script>
+document.getElementById('a').textContent=R.scenes_total;
+document.getElementById('b').textContent=R.summary.steps_total;
+document.getElementById('c').textContent=R.summary.console_errors_total;
+document.getElementById('n').textContent='measured · headless Chromium, '+R.measured_on.date+' · python analysis/bench.py';
+</script></body></html>

@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><script src="data.js"></script>
+<style>
+.frame{width:1280px;height:810px;padding:32px 40px}
+.g{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.t{background:var(--surface-1);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.t img{display:block;width:100%;aspect-ratio:1280/800;object-fit:cover}
+.t div{font:500 11.5px 'JetBrains Mono';padding:5px 8px;color:var(--text-secondary);white-space:nowrap;overflow:hidden}
+</style></head><body><div class="frame"><div class="g" id="g"></div></div>
+<script>document.getElementById('g').innerHTML=R.scenes.map(r=>`<div class="t"><img src="../../web/poster/${r.id}.jpg"><div>${r.id}</div></div>`).join('');</script></body></html>

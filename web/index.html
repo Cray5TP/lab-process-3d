@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>lab-process-3d — interactive 3D explainers</title>
+<style>
+:root{--bg:#0b0c0e;--card:#191919;--line:#2c2c2c;--fg:#efefef;--sub:#9c9c9c;--acc:#338ced}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:28px 24px 8px;max-width:1280px;margin:0 auto}
+h1{margin:0 0 4px;font-size:26px;letter-spacing:-.02em}
+header p{margin:0;color:var(--sub)}
+#q{margin:16px 0 0;width:100%;max-width:420px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit}
+main{max-width:1280px;margin:0 auto;padding:16px 24px 48px}
+h2{font-size:18px;margin:28px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .15s}
+a.card:hover{border-color:var(--acc)}
+a.card img{display:block;width:100%;aspect-ratio:1280/800;object-fit:cover;background:#222}
+a.card div{padding:10px 12px 12px}
+a.card b{display:block;font-size:13px;color:var(--acc);font-family:ui-monospace,Menlo,Consolas,monospace}
+a.card span{display:block;margin-top:2px;font-size:13px;color:var(--sub);line-height:1.35}
+a.card.svg img{object-fit:contain;background:#f5f7fa}
+</style>
+</head>
+<body>
+<header>
+  <h1>lab-process-3d</h1>
+  <p>Interactive three.js explainers for semiconductor / thin-film process steps and lab instruments. Click a card, then press play (or step with 1 2 3 …).</p>
+  <input id="q" type="search" placeholder="Filter scenes (e.g. xps, deposition, etch)…" aria-label="Filter scenes">
+</header>
+<main>
+  <h2>3D scenes <small id="n" style="color:var(--sub);font-weight:400"></small></h2>
+  <div class="grid" id="scenes"></div>
+  <h2>Animated SVG instrument diagrams</h2>
+  <div class="grid" id="svgs"></div>
+</main>
+<script>
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('scenes.json').then(r => r.json()).then(rows => {
+  const el = document.getElementById('scenes');
+  el.innerHTML = rows.map(r => `<a class="card" data-t="${esc((r.id + ' ' + r.title).toLowerCase())}" href="view.html?scene=${r.id}"><img loading="lazy" src="poster/${r.id}.jpg" alt="${esc(r.id)}"><div><b>${r.id}</b><span>${esc(r.title)}</span></div></a>`).join('');
+  document.getElementById('n').textContent = '(' + rows.length + ')';
+  document.getElementById('q').addEventListener('input', e => {
+    const t = e.target.value.toLowerCase();
+    el.querySelectorAll('a.card').forEach(a => a.style.display = a.dataset.t.includes(t) ? '' : 'none');
+  });
+});
+fetch('equip/index.json').then(r => r.ok ? r.json() : []).then(rows => {
+  document.getElementById('svgs').innerHTML = rows.map(r => `<a class="card svg" href="equip/${r.id}.svg"><img loading="lazy" src="equip/${r.id}.svg" alt="${esc(r.id)}"><div><b>${esc(r.id)}</b><span>${esc(r.title)}</span></div></a>`).join('');
+});
+</script>
+</body>
+</html>

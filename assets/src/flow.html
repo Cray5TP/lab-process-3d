@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:960px;height:540px;padding:34px 40px}
+h3{font:700 26px/1.15 Inter;letter-spacing:-.02em;margin:10px 0 24px}
+.row{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;position:relative}
+.step{padding:16px 16px 14px;min-height:190px;opacity:.28;transition:none;position:relative}
+.step .n{font:600 12px 'JetBrains Mono';color:var(--text-secondary)}
+.step b{display:block;font:700 18px Inter;margin:6px 0 8px}
+.step code{display:block;font:400 12.5px/1.5 'JetBrains Mono';color:var(--text-secondary);white-space:pre-wrap}
+.step .res{font:600 13px 'JetBrains Mono';margin-top:12px}
+.arrow{position:absolute;top:92px;font:700 22px 'JetBrains Mono';color:var(--text-tertiary)}
+.foot2{margin-top:26px;font:500 14px/1.5 Inter;color:var(--text-secondary)}
+</style></head><body><div class="frame">
+<div class="eyebrow">add a scene in 4 steps</div>
+<h3>One file in, one card out.</h3>
+<div class="row" id="row">
+ <div class="card step"><span class="n">1</span><b>Write the scene</b><code>web/scenes/anneal.js
+export default {
+  title, spec,
+  build(ctx) {…
+    return { steps, update }
+}}</code><div class="res" style="color:var(--haiku)">1 file, core.js untouched</div></div>
+ <div class="card step"><span class="n">2</span><b>Index + poster</b><code>python tools/build_index.py
+python tools/posters.py anneal</code><div class="res" style="color:var(--opus)">scenes.json + poster/anneal.jpg</div></div>
+ <div class="card step"><span class="n">3</span><b>Serve and look</b><code>python -m http.server -d web
+view.html?scene=anneal</code><div class="res" style="color:var(--fable)">step, orbit, section, labels</div></div>
+ <div class="card step"><span class="n">4</span><b>Run the checks</b><code>python -m unittest discover tests</code><div class="res" style="color:var(--sonnet)">console errors, steps, blank render</div></div>
+</div>
+<div class="foot2" id="f">The Claude Code skill <span class="mono" style="color:var(--text-primary)">skills/lab-process-scene</span> walks through exactly this.</div>
+</div>
+<script>
+function render(t){
+  document.querySelectorAll('.step').forEach((s,i)=>{
+    const a=0.6+i*1.8, k=Math.min(1,Math.max(0,(t-a)/0.5));
+    s.style.opacity=.28+.72*k; s.style.borderColor = k>0.5 ? 'var(--text-secondary)' : 'var(--line)';
+  });
+  document.getElementById('f').style.opacity = t>8 ? 1 : .55;
+}
+render(0);
+</script></body></html>

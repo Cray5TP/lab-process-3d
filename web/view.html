@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>lab-process-3d</title>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/jsm/"}}</script>
+<style>
+:root{--bg:#eef1f5;--bg2:#dfe4ea;--fg:#17202b;--sub:#4a5666;--card:rgba(255,255,255,.92);--line:#2b3a4d;--acc:#1f6feb;--bd:rgba(20,30,45,.14)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10151c;--bg2:#1a222d;--fg:#e9eef5;--sub:#a9b6c6;--card:rgba(22,29,39,.92);--line:#c9d6e6;--acc:#5aa2ff;--bd:rgba(255,255,255,.16)}}
+:root[data-theme=dark]{--bg:#10151c;--bg2:#1a222d;--fg:#e9eef5;--sub:#a9b6c6;--card:rgba(22,29,39,.92);--line:#c9d6e6;--acc:#5aa2ff;--bd:rgba(255,255,255,.16)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#app{display:flex;flex-direction:column;height:100%;min-height:420px}
+#hd{padding:10px 14px 4px}
+#ttl{font-size:17px;font-weight:700}
+#spec{font-size:14px;color:var(--sub)}
+#stage{position:relative;flex:1;min-height:260px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,var(--bg) 0%,var(--bg2) 100%)}
+#stage canvas{display:block;width:100%;height:100%}
+#leaders{position:absolute;inset:0;pointer-events:none;width:100%;height:100%}
+#labels{position:absolute;inset:0;pointer-events:none;z-index:2}
+.lb{position:absolute;left:0;top:0;padding:3px 8px;border-radius:7px;background:var(--card);border:1px solid var(--bd);font-size:14px;line-height:1.25;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.12);will-change:transform}
+.lb small{display:block;font-size:12.5px;color:var(--sub)}
+.lb i{font-style:normal;color:var(--sub);font-size:13px;margin-left:4px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--line);border:1.5px solid var(--bg);pointer-events:none}
+#cap{padding:8px 14px;min-height:56px;border-top:1px solid var(--bd)}
+#cap b{color:var(--acc);margin-right:6px}
+#bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 10px 10px}
+#bar button{font:inherit;font-size:14px;min-width:38px;height:34px;padding:0 10px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--fg);cursor:pointer}
+#bar button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+#dots{display:flex;gap:4px}
+#dots button{min-width:30px;padding:0}
+#bar label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--sub)}
+#bar input[type=range]{width:110px}
+.sp{flex:1}
+#legend{display:none;margin:0;padding:6px 14px 12px 36px;font-size:14px;columns:2;column-gap:18px;border-top:1px solid var(--bd)}
+#legend li{break-inside:avoid;margin:2px 0}
+#legend li small{color:var(--sub)}
+#err{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:20px;text-align:center;color:var(--sub)}
+#hd,#cap,#bar,#legend{flex-shrink:0}
+.lb.num{padding:0;width:22px;height:22px;border-radius:50%;text-align:center;line-height:20px;background:var(--acc);color:#fff;font-weight:700;font-size:12.5px}
+@media (max-width:640px){#app{height:auto}#stage{flex:none;height:min(64vh,360px)}#legend{display:block;columns:1}#ttl{font-size:16px}#spec{font-size:13px}#bar input[type=range]{width:80px}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header id="hd"><div id="ttl"></div><div id="spec"></div></header>
+  <div id="stage"><svg id="leaders"></svg><div id="labels"></div><div id="err"></div></div>
+  <div id="cap" aria-live="polite"><b id="sn"></b><span id="st"></span></div>
+  <div id="bar">
+    <button id="bPrev" title="Previous step" aria-label="Previous step">◀◀</button>
+    <button id="bPlay" title="Play/pause" aria-label="Play">▶</button>
+    <button id="bNext" title="Next step" aria-label="Next step">▶▶</button>
+    <span id="dots"></span>
+    <label>Explode <input id="rEx" type="range" min="0" max="1" step="0.01" value="0"></label>
+    <button id="bCut" aria-pressed="true" title="Section on/off">Section</button>
+    <span class="sp"></span>
+    <button id="bHome" title="Initial view">Initial view</button>
+    <button id="bTheme" title="Light/dark">◐</button>
+    <button id="bFull" title="Fullscreen">⛶</button>
+  </div>
+  <ol id="legend"></ol>
+</div>
+<script type="module">
+import { run } from './core.js';
+const s = new URLSearchParams(location.search).get('scene') || get('s') || 'ald';
+if (!/^[\w-]+$/.test(s)) throw new Error('bad scene id');
+import(`./scenes/${s}.js`).then(m => run(m.default)).catch(e => {
+  const el = document.getElementById('err'); el.style.display = 'flex';
+  el.textContent = 'Could not load the 3D figure: ' + e.message; console.error(e);
+});
+</script>
+</body>
+</html>

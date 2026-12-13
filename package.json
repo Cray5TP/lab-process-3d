@@ -1,0 +1,11 @@
+{
+  "name": "lab-process-3d",
+  "version": "0.1.0",
+  "description": "Interactive three.js 3D explainers for semiconductor / thin-film process steps and lab instruments, plus an animated-SVG instrument diagram generator.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "npx serve web",
+    "test": "python -m unittest discover tests -v"
+  }
+}

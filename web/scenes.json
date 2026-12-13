@@ -1,0 +1,114 @@
+[
+ {
+  "id": "aes",
+  "title": "AES Auger electron spectroscopy — cylindrical mirror analyzer (CMA) cross-section and the Auger three-electron process"
+ },
+ {
+  "id": "afm",
+  "title": "AFM atomic force microscope — optical lever, tapping mode, height map via feedback"
+ },
+ {
+  "id": "ald",
+  "title": "ALD atomic layer deposition — chamber cross-section and surface reactions (Al₂O₃, TMA/H₂O)"
+ },
+ {
+  "id": "contact-angle",
+  "title": "Contact-angle meter — goniometer setup and Young force balance"
+ },
+ {
+  "id": "eds-wds",
+  "title": "EDS · WDS X-ray spectroscopy — SDD detector and analyzing crystal (Rowland circle) inside an SEM"
+ },
+ {
+  "id": "ellipso",
+  "title": "Spectroscopic ellipsometer (SE) — measuring film thickness from the polarization change Ψ·Δ"
+ },
+ {
+  "id": "evap",
+  "title": "E-beam evaporator — 270° e-beam, QCM, planetary dome and lift-off (Ti/Au)"
+ },
+ {
+  "id": "fib",
+  "title": "FIB focused ion beam (dual beam) — cross-section milling and TEM lamella lift-out"
+ },
+ {
+  "id": "fourpp-hall",
+  "title": "Four-point-probe sheet resistance · van der Pauw Hall measurement — why current and voltage terminals are separate"
+ },
+ {
+  "id": "ftir",
+  "title": "FTIR Fourier-transform infrared spectrometer — Michelson interferometer and ATR"
+ },
+ {
+  "id": "gaa-nanosheet",
+  "title": "FinFET -> GAA nanosheet — until the gate wraps all four sides of the channel"
+ },
+ {
+  "id": "hbm-bonding",
+  "title": "HBM stacking and Cu-Cu hybrid bonding — die-to-wafer (D2W)"
+ },
+ {
+  "id": "hybrid-metrology",
+  "title": "Hybrid metrology — several instruments see the same pattern at different depths and areas"
+ },
+ {
+  "id": "icp",
+  "title": "ICP-MS · OES — cross-section of torch, plasma, cones, quadrupole and collision cell"
+ },
+ {
+  "id": "inline-metrology",
+  "title": "Inline metrology · inspection -> failure analysis — fab line flow"
+ },
+ {
+  "id": "litho",
+  "title": "Photolithography — ArF immersion scanner and PR exposure · development"
+ },
+ {
+  "id": "pecvd",
+  "title": "PECVD parallel plate (CCP) — chamber cross-section and SiNₓ film growth (SiH₄/NH₃)"
+ },
+ {
+  "id": "raman",
+  "title": "Raman spectrometer — confocal microscope, grating spectrometer and Raman scattering"
+ },
+ {
+  "id": "rie",
+  "title": "ICP-RIE dry etch — chamber cross-section and anisotropic etching under a mask"
+ },
+ {
+  "id": "sem",
+  "title": "SEM scanning electron microscope — column cross-section and how the image is formed"
+ },
+ {
+  "id": "sims",
+  "title": "SIMS secondary ion mass spectrometer — magnetic sector cross-section and crater depth profiling"
+ },
+ {
+  "id": "solgel",
+  "title": "Spin coating + sol-gel heat treatment — drop · spin -> dry -> pyrolysis · crystallization -> repeat layers"
+ },
+ {
+  "id": "sputter",
+  "title": "Magnetron sputtering — chamber cross-section and oxide film growth (Ar⁺ + O₂ reactive)"
+ },
+ {
+  "id": "tem",
+  "title": "TEM / STEM transmission electron microscope — column cross-section, HAADF · EELS"
+ },
+ {
+  "id": "xps",
+  "title": "XPS X-ray photoelectron spectrometer — monochromatic X-ray source · hemispherical analyzer cross-section and photoelectron emission"
+ },
+ {
+  "id": "xrd",
+  "title": "XRD X-ray diffraction — θ-θ goniometer and the Bragg condition"
+ },
+ {
+  "id": "xrf",
+  "title": "XRF X-ray fluorescence analyzer — X-ray tube and SDD measurement chamber cross-section and fluorescence X-ray generation"
+ },
+ {
+  "id": "xrr",
+  "title": "XRR X-ray reflectivity — low-angle reflection and Kiessig fringes"
+ }
+]

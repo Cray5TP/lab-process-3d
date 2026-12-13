@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="AFM Atomic Force Microscope" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><style>text{font-family:Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;}.surf{animation:sf 2.4s linear infinite}@keyframes sf{from{transform:translate(0px,0px)}to{transform:translate(-80px,0px)}}.cant{transform-box:view-box;transform-origin:226px 352px;animation:ct 2.4s linear infinite}@keyframes ct{0%{transform:rotate(0deg)}34%{transform:rotate(0deg)}50%{transform:rotate(-4deg)}66%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}.refl{transform-box:view-box;transform-origin:318px 350px;animation:rf 2.4s linear infinite}@keyframes rf{0%{transform:rotate(0deg)}34%{transform:rotate(0deg)}50%{transform:rotate(-8deg)}66%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}.osc{animation:os .5s ease-in-out infinite alternate}@keyframes os{from{transform:translate(0px,-5px)}to{transform:translate(0px,5px)}}.flow{stroke-dasharray:5 7;animation:fl .8s linear infinite}@keyframes fl{to{stroke-dashoffset:-12}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><defs>
+<linearGradient id="gMetal" x1="0" x2="1"><stop offset="0" stop-color="#9aa2af"/><stop offset=".35" stop-color="#d4d9e0"/><stop offset="1" stop-color="#7d8594"/></linearGradient>
+<linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4d9e0"/><stop offset="1" stop-color="#8a92a0"/></linearGradient>
+<linearGradient id="gDark" x1="0" x2="1"><stop offset="0" stop-color="#4b5361"/><stop offset=".4" stop-color="#6b7484"/><stop offset="1" stop-color="#3a414d"/></linearGradient>
+<linearGradient id="gCu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3a46a"/><stop offset="1" stop-color="#a65b25"/></linearGradient>
+<linearGradient id="gGlass" x1="0" x2="1"><stop offset="0" stop-color="#dbeafe" stop-opacity=".9"/><stop offset="1" stop-color="#93c5fd" stop-opacity=".7"/></linearGradient>
+<linearGradient id="gSi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ca3af"/><stop offset="1" stop-color="#6b7280"/></linearGradient>
+<radialGradient id="gGlow"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".4" stop-color="#93c5fd" stop-opacity=".7"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="blur2"><feGaussianBlur stdDeviation="2"/></filter>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7d8594" stroke-width="1.2"/></pattern>
+</defs><rect width="1200" height="750" fill="#f5f7fa"/><text x="24" y="38" font-size="22" font-weight="800" fill="#141a26">AFM Atomic Force Microscope</text><text x="24" y="62" font-size="15" fill="#4a5263">A cantilever with a sharp tip feels the surface and the bending is read by a laser to measure height — no vacuum needed, precise height (z)</text><rect x="40" y="652" width="560" height="26" rx="4" fill="url(#gDark)" stroke="#262b33"/>
+<path d="M58,678 h24 v18 h-24z" fill="#1f242c"/>
+<path d="M62,690 q4,-6 8,0 q4,6 8,0" stroke="#9aa2af" fill="none" stroke-width="1.5"/>
+<path d="M318,678 h24 v18 h-24z" fill="#1f242c"/>
+<path d="M322,690 q4,-6 8,0 q4,6 8,0" stroke="#9aa2af" fill="none" stroke-width="1.5"/>
+<path d="M558,678 h24 v18 h-24z" fill="#1f242c"/>
+<path d="M562,690 q4,-6 8,0 q4,6 8,0" stroke="#9aa2af" fill="none" stroke-width="1.5"/>
+<rect x="60" y="630" width="520" height="22" rx="3" fill="url(#gMetalV)" stroke="#3a414d"/>
+<rect x="232" y="420" width="96" height="198" rx="6" fill="#e7d9c0" stroke="#7c6a4a"/>
+<line x1="256" y1="426" x2="256" y2="612" stroke="#7c6a4a" stroke-dasharray="4 3"/>
+<line x1="280" y1="426" x2="280" y2="612" stroke="#7c6a4a" stroke-dasharray="4 3"/>
+<line x1="304" y1="426" x2="304" y2="612" stroke="#7c6a4a" stroke-dasharray="4 3"/>
+<rect x="220" y="612" width="120" height="18" rx="3" fill="url(#gDark)" stroke="#262b33"/>
+<rect x="226" y="404" width="108" height="16" rx="3" fill="url(#gMetalV)" stroke="#3a414d"/>
+<clipPath id="afmClip"><rect x="226" y="372" width="108" height="32"/></clipPath>
+<g clip-path="url(#afmClip)"><g class="surf"><path d="M146,404 L173,392 C179,392 181,385 186,385 C191,385 193,392 199,392 L226,392 L253,392 C259,392 261,385 266,385 C271,385 273,392 279,392 L306,392 L333,392 C339,392 341,385 346,385 C351,385 353,392 359,392 L386,392 L413,392 C419,392 421,385 426,385 C431,385 433,392 439,392 L466,392 L493,392 C499,392 501,385 506,385 C511,385 513,392 519,392 L546,392 L546,404 Z" fill="#a78bfa" stroke="#5b21b6"/></g></g>
+<rect x="90" y="250" width="440" height="40" rx="6" fill="url(#gMetal)" stroke="#3a414d"/>
+<rect x="102" y="290" width="16" height="340" fill="url(#gMetal)" stroke="#3a414d"/>
+<line x1="102" y1="300" x2="118" y2="304" stroke="#4b5361"/>
+<line x1="102" y1="308" x2="118" y2="312" stroke="#4b5361"/>
+<line x1="102" y1="316" x2="118" y2="320" stroke="#4b5361"/>
+<line x1="102" y1="324" x2="118" y2="328" stroke="#4b5361"/>
+<line x1="102" y1="332" x2="118" y2="336" stroke="#4b5361"/>
+<line x1="102" y1="340" x2="118" y2="344" stroke="#4b5361"/>
+<line x1="102" y1="348" x2="118" y2="352" stroke="#4b5361"/>
+<line x1="102" y1="356" x2="118" y2="360" stroke="#4b5361"/>
+<line x1="102" y1="364" x2="118" y2="368" stroke="#4b5361"/>
+<line x1="102" y1="372" x2="118" y2="376" stroke="#4b5361"/>
+<line x1="102" y1="380" x2="118" y2="384" stroke="#4b5361"/>
+<line x1="102" y1="388" x2="118" y2="392" stroke="#4b5361"/>
+<line x1="102" y1="396" x2="118" y2="400" stroke="#4b5361"/>
+<line x1="102" y1="404" x2="118" y2="408" stroke="#4b5361"/>
+<rect x="502" y="290" width="16" height="340" fill="url(#gMetal)" stroke="#3a414d"/>
+<line x1="502" y1="300" x2="518" y2="304" stroke="#4b5361"/>
+<line x1="502" y1="308" x2="518" y2="312" stroke="#4b5361"/>
+<line x1="502" y1="316" x2="518" y2="320" stroke="#4b5361"/>
+<line x1="502" y1="324" x2="518" y2="328" stroke="#4b5361"/>
+<line x1="502" y1="332" x2="518" y2="336" stroke="#4b5361"/>
+<line x1="502" y1="340" x2="518" y2="344" stroke="#4b5361"/>
+<line x1="502" y1="348" x2="518" y2="352" stroke="#4b5361"/>
+<line x1="502" y1="356" x2="518" y2="360" stroke="#4b5361"/>
+<line x1="502" y1="364" x2="518" y2="368" stroke="#4b5361"/>
+<line x1="502" y1="372" x2="518" y2="376" stroke="#4b5361"/>
+<line x1="502" y1="380" x2="518" y2="384" stroke="#4b5361"/>
+<line x1="502" y1="388" x2="518" y2="392" stroke="#4b5361"/>
+<line x1="502" y1="396" x2="518" y2="400" stroke="#4b5361"/>
+<line x1="502" y1="404" x2="518" y2="408" stroke="#4b5361"/>
+<rect x="486" y="200" width="48" height="50" rx="4" fill="url(#gDark)" stroke="#262b33"/>
+<rect x="194" y="290" width="40" height="52" fill="url(#gMetalV)" stroke="#3a414d"/>
+<rect x="190" y="340" width="40" height="10" fill="#f59e0b" stroke="#92400e"/>
+<rect x="200" y="350" width="30" height="8" fill="#334155"/>
+<g class="cant"><path d="M226,350 L322,350 L322,354 L226,354 Z" fill="#475569"/><path d="M314,354 L322,354 L318,384 Z" fill="#334155"/></g>
+<rect x="120" y="120" width="70" height="34" rx="5" fill="url(#gDark)" stroke="#262b33"/><rect x="190" y="130" width="8" height="14" fill="#7f1d1d"/>
+<path d="M300,124 l22,22 l-6,6 l-22,-22z" fill="#cbd5e1" stroke="#475569"/>
+<path d="M198,137 L309,137 L318,350" stroke="#dc2626" stroke-width="2.2" fill="none"/>
+<g class="refl"><line x1="318" y1="350" x2="458" y2="150" stroke="#dc2626" stroke-width="2.2"/><circle cx="458" cy="150" r="5" fill="#dc2626"/></g>
+<rect x="430" y="118" width="62" height="62" rx="4" fill="#1f242c"/>
+<rect x="433" y="121" width="26" height="26" fill="#334155" stroke="#64748b"/>
+<text x="446.0" y="139.0" font-size="14" fill="#cbd5e1" text-anchor="middle">A</text>
+<rect x="463" y="121" width="26" height="26" fill="#334155" stroke="#64748b"/>
+<text x="476.0" y="139.0" font-size="14" fill="#cbd5e1" text-anchor="middle">B</text>
+<rect x="433" y="151" width="26" height="26" fill="#334155" stroke="#64748b"/>
+<text x="446.0" y="169.0" font-size="14" fill="#cbd5e1" text-anchor="middle">C</text>
+<rect x="463" y="151" width="26" height="26" fill="#334155" stroke="#64748b"/>
+<text x="476.0" y="169.0" font-size="14" fill="#cbd5e1" text-anchor="middle">D</text>
+<g class="refl"><circle cx="458" cy="150" r="6" fill="#fca5a5" opacity=".9"/></g>
+<rect x="390" y="420" width="196" height="150" rx="8" fill="#1f2937" stroke="#0b0d10"/>
+<text x="488.0" y="446.0" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">Feedback controller</text>
+<text x="404.0" y="474.0" font-size="14" fill="#cbd5e1" text-anchor="start">error = signal − setpoint</text>
+<text x="404.0" y="498.0" font-size="14" fill="#cbd5e1" text-anchor="start">PID -&gt; z voltage</text>
+<text x="404.0" y="522.0" font-size="14" fill="#cbd5e1" text-anchor="start">z voltage = height image</text>
+<path d="M492,150 H560 V420" stroke="#059669" stroke-width="2" fill="none" class="flow"/><circle cx="560" cy="420" r="3" fill="#059669"/>
+<path d="M390,540 H352 V560 H328" stroke="#f59e0b" stroke-width="2" fill="none" class="flow"/><circle cx="328" cy="560" r="3" fill="#f59e0b"/>
+<text x="110.0" y="108.0" font-size="15" font-weight="700" fill="#141a26">Laser diode</text>
+<path d="M105.0,103.2 L140.0,120.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="140.0" cy="120.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="214.4" y="104.0" font-size="15" font-weight="700" fill="#141a26">Mirror</text>
+<path d="M267.0,99.2 L304.0,128.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="304.0" cy="128.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="275.7" y="92.0" font-size="15" font-weight="700" fill="#141a26">Quad detector<tspan font-size="14" font-weight="400" fill="#4a5263">  PSPD</tspan></text>
+<path d="M429.0,87.2 L436.0,118.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="436.0" cy="118.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="60.5" y="364.0" font-size="15" font-weight="700" fill="#141a26">Dither piezo</text>
+<path d="M155.0,359.2 L192.0,345.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="192.0" cy="345.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="38.5" y="392.0" font-size="15" font-weight="700" fill="#141a26">Cantilever · tip</text>
+<path d="M155.0,387.2 L262.0,352.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="262.0" cy="352.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="226.6" y="230.0" font-size="15" font-weight="700" fill="#141a26">z approach motor</text>
+<path d="M357.0,225.2 L486.0,222.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="486.0" cy="222.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="11.7" y="470.0" font-size="15" font-weight="700" fill="#141a26">Piezo tube scanner</text>
+<path d="M155.0,465.2 L236.0,470.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="236.0" cy="470.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="100.5" y="420.0" font-size="15" font-weight="700" fill="#141a26">Sample</text>
+<path d="M155.0,415.2 L230.0,404.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="230.0" cy="404.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="33.1" y="600.0" font-size="15" font-weight="700" fill="#141a26">x·y·z electrodes</text>
+<path d="M155.0,595.2 L256.0,590.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="256.0" cy="590.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="170.0" y="726.0" font-size="15" font-weight="700" fill="#141a26">Isolator mount</text>
+<path d="M165.0,721.2 L330.0,690.0" stroke="#5b6475" stroke-width="1" fill="none"/><circle cx="330.0" cy="690.0" r="2.6" fill="#141a26" stroke="#fff" stroke-width="1"/>
+<text x="370.0" y="334.0" font-size="14" fill="#059669" text-anchor="start">Deflection signal (A+B)−(C+D)</text>
+<rect x="612" y="80" width="568" height="246" rx="10" fill="#ffffff" stroke="#1a2333" stroke-opacity=".14"/>
+<text x="626.0" y="104.0" font-size="16" fill="#141a26" font-weight="700" text-anchor="start">Contact mode vs tapping mode</text>
+<text x="864.8" y="104.0" font-size="14" fill="#4a5263" text-anchor="start">Contact / Tapping</text>
+<path d="M640,250 h230 v18 h-230z" fill="#ddd6fe" stroke="#5b21b6"/>
+<path d="M680,210 L760,210 L760,214 L680,214Z" fill="#475569"/><path d="M752,214 L760,214 L756,250Z" fill="#334155"/>
+<path d="M700,256 h40" stroke="#dc2626" stroke-width="2"/><path d="M736,252 l6,4 l-6,4" fill="none" stroke="#dc2626" stroke-width="2"/>
+<text x="640.0" y="292.0" font-size="14" fill="#141a26" text-anchor="start">Always touching: fast</text>
+<text x="640.0" y="312.0" font-size="14" fill="#dc2626" text-anchor="start">Drags: hurts soft samples</text>
+<path d="M910,250 h250 v18 h-250z" fill="#ddd6fe" stroke="#5b21b6"/>
+<g class="osc"><path d="M950,210 L1030,210 L1030,214 L950,214Z" fill="#475569"/><path d="M1022,214 L1030,214 L1026,244Z" fill="#334155"/></g>
+<polyline points="1060,150.0 1062,156.8 1064,161.2 1066,161.7 1068,158.1 1070,151.7 1072,144.7 1074,139.5 1076,138.0 1078,140.7 1080,146.6 1082,153.7 1084,159.5 1086,162.0 1088,160.3 1090,154.9 1092,147.9 1094,141.6 1096,138.2 1098,139.0 1100,143.6 1102,150.4 1104,157.1 1106,161.3 1108,161.6 1110,153.9 1112,150.6 1114,147.2 1116,144.7 1118,144.0 1120,145.5 1122,148.5 1124,152.1 1126,154.9 1128,156.0 1130,155.0 1132,152.3 1134,148.8 1136,145.7 1138,144.1 1140,144.6 1142,147.0 1144,150.4 1146,153.7 1148,155.7 1150,155.7 1152,153.7 1154,150.4 1156,147.0 1158,144.6" stroke="#2563eb" stroke-width="1.8" fill="none"/>
+<text x="1056.0" y="182.0" font-size="14" fill="#2563eb" text-anchor="start">Amplitude drops</text>
+<text x="910.0" y="292.0" font-size="14" fill="#141a26" text-anchor="start">Taps: low lateral force</text>
+<text x="910.0" y="312.0" font-size="14" fill="#4a5263" text-anchor="start">Amplitude held · phase = material</text>
+<text x="910.0" y="128.0" font-size="14" fill="#141a26" font-weight="700" text-anchor="start">Resonant oscillation</text>
+<text x="640.0" y="128.0" font-size="14" fill="#141a26" font-weight="700" text-anchor="start">Static deflection</text>
+<rect x="612" y="340" width="568" height="210" rx="10" fill="#ffffff" stroke="#1a2333" stroke-opacity=".14"/>
+<text x="626.0" y="364.0" font-size="16" fill="#141a26" font-weight="700" text-anchor="start">Tip convolution: widths look wider, narrow trenches look shallower</text>
+<text x="1147.7" y="364.0" font-size="14" fill="#4a5263" text-anchor="start">Tip</text>
+<path d="M640,520 h120 v-60 h24 v60 h80 v-60 h4 v60 h62 v-60 h54 v60 h12 v-60 h54 v60 h58 v20 h-468z" fill="#ddd6fe" stroke="#5b21b6"/>
+<path d="M640,520 h94 q0,-60 38,-60 q38,0 38,60 h22 q0,-34 22,-48 q20,14 22,48 h36 q14,0 18,-60 h48 l12,22 l12,-22 h48 q4,60 18,60 h40" stroke="#dc2626" stroke-width="2.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M760,460 m-12,-50 l12,50 l12,-50z" fill="#334155"/><circle cx="760" cy="458" r="8" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="640.0" y="384.0" font-size="14" fill="#141a26" text-anchor="start">Solid line = real surface  ·  dotted line = what the AFM draws</text>
+<text x="640.0" y="408.0" font-size="14" fill="#4a5263" text-anchor="start">The larger the tip radius R, the wider convex features look</text>
+<text x="990.0" y="432.0" font-size="14" fill="#4a5263" text-anchor="middle">Narrow trench</text>
+<text x="1100.0" y="452.0" font-size="14" fill="#dc2626" text-anchor="middle">cannot reach the bottom</text>
+<rect x="612" y="564" width="568" height="172" rx="10" fill="#ffffff" stroke="#1a2333" stroke-opacity=".14"/>
+<text x="626.0" y="588.0" font-size="16" fill="#141a26" font-weight="700" text-anchor="start">2D film thickness = step height</text>
+<text x="874.6" y="588.0" font-size="14" fill="#4a5263" text-anchor="start">Step height</text>
+<rect x="640" y="660" width="250" height="26" fill="url(#gGlass)" stroke="#60a5fa"/><rect x="700" y="648" width="130" height="12" fill="#a78bfa" stroke="#5b21b6"/>
+<path d="M908,686 L960,686 L966,652 L1060,652 L1066,686 L1160,686" stroke="#2563eb" stroke-width="2.2" fill="none"/><path d="M1110,686 v-34" stroke="#141a26"/><path d="M1100,652 h20 M1100,686 h20" stroke="#141a26"/>
+<text x="1124.0" y="674.0" font-size="15" fill="#141a26" font-weight="700" text-anchor="start">Δz</text>
+<text x="640.0" y="610.0" font-size="14" fill="#141a26" text-anchor="start">Height resolution sub-nm (noise level ≈ 0.1 nm range)</text>
+<text x="640.0" y="714.0" font-size="14" fill="#4a5263" text-anchor="start">Water/dirt under the flake -&gt; few-Å error; average spots</text></svg>

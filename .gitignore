@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+equip_gen/out/
+_tmp/
+node_modules/
+.DS_Store

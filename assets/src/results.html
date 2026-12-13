@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><script src="data.js"></script>
+<style>
+.frame{width:1280px;height:720px;padding:40px 48px}
+h2{font:700 30px/1.15 Inter;letter-spacing:-.02em;margin:10px 0 4px}
+p.s{font:400 15px/1.4 Inter;color:var(--text-secondary)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.card{padding:16px 18px 14px;height:524px}
+.card h3{font:600 15px Inter;margin-bottom:2px}.card small{font:400 12px 'JetBrains Mono';color:var(--text-secondary)}
+.bars{margin-top:10px;display:grid;gap:2px}
+.r{display:grid;grid-template-columns:118px 1fr 52px;align-items:center;gap:8px;font:400 10.5px 'JetBrains Mono';color:var(--text-secondary);height:12px}
+.r i{display:block;height:9px;border-radius:2px}
+.r b{font-weight:500;color:var(--text-primary);text-align:right}
+</style></head><body><div class="frame">
+<div class="eyebrow" id="e"></div>
+<h2 id="h"></h2><p class="s" id="s"></p>
+<div class="cols">
+ <div class="card"><h3>Load time to first frames</h3><small>ms, median of 3 fresh loads</small><div class="bars" id="L"></div></div>
+ <div class="card"><h3>Playback frame rate</h3><small>fps over 3 s while the steps play · software GL, no GPU</small><div class="bars" id="F"></div></div>
+</div></div>
+<script>
+const S=R.scenes, m=R.measured_on, y=R.summary;
+document.getElementById('e').textContent='analysis/results.json · '+m.date+' · '+m.chromium.split(' ')[0]+' headless';
+document.getElementById('h').textContent=R.scenes_total+' scenes: median load '+(y.load_ms_median/1000).toFixed(1)+' s, median '+y.fps_median+' fps on a CPU renderer';
+document.getElementById('s').textContent=m.cpu+' · '+m.cpu_threads+' threads · '+m.os.split('-').slice(0,2).join(' ')+' · 1280x800 viewport. Software rendering, no GPU: read these as CPU-renderer numbers.';
+const lmax=Math.max(...S.map(r=>r.load_ms_median)), fmax=Math.max(...S.map(r=>r.fps_playback));
+const row=(n,v,max,col,t)=>`<div class="r"><span>${n}</span><i style="width:${Math.max(2,v/max*100)}%;background:${col}"></i><b>${t}</b></div>`;
+document.getElementById('L').innerHTML=S.map(r=>row(r.id,r.load_ms_median,lmax,'var(--opus)',r.load_ms_median)).join('');
+document.getElementById('F').innerHTML=S.map(r=>row(r.id,r.fps_playback,fmax,'var(--haiku)',r.fps_playback)).join('');
+</script></body></html>

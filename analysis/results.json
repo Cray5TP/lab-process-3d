@@ -1,0 +1,502 @@
+{
+ "measured_on": {
+  "date": "2026-12-14",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD Ryzen 9 7950X3D 16-Core Processor",
+  "cpu_threads": 32,
+  "python": "3.12.8",
+  "chromium": "156.0.8078.4",
+  "renderer": "headless Chromium, software GL (SwiftShader) — no GPU",
+  "viewport": "1280x800"
+ },
+ "method": {
+  "load_ms": "median of 3 fresh-context loads, view.html?scene=<id> until window.__fig.ready (3 rendered frames), local http server",
+  "fps_playback": "requestAnimationFrame callbacks per second over 3 s while the step animation plays (software GL), one run per scene"
+ },
+ "scenes_total": 28,
+ "scenes": [
+  {
+   "id": "aes",
+   "load_ms_median": 2651,
+   "load_ms_all": [
+    3032,
+    2651,
+    2629
+   ],
+   "console_errors": 0,
+   "js_kb": 17.7,
+   "poster_kb": 90.9,
+   "steps": 5,
+   "play_seconds": 36,
+   "fps_playback": 9.1
+  },
+  {
+   "id": "afm",
+   "load_ms_median": 1945,
+   "load_ms_all": [
+    1014,
+    2063,
+    1945
+   ],
+   "console_errors": 0,
+   "js_kb": 15.4,
+   "poster_kb": 100.0,
+   "steps": 4,
+   "play_seconds": 31,
+   "fps_playback": 10.3
+  },
+  {
+   "id": "ald",
+   "load_ms_median": 1002,
+   "load_ms_all": [
+    2290,
+    1002,
+    992
+   ],
+   "console_errors": 0,
+   "js_kb": 19.8,
+   "poster_kb": 100.4,
+   "steps": 4,
+   "play_seconds": 28,
+   "fps_playback": 8.3
+  },
+  {
+   "id": "contact-angle",
+   "load_ms_median": 722,
+   "load_ms_all": [
+    722,
+    722,
+    756
+   ],
+   "console_errors": 0,
+   "js_kb": 13.5,
+   "poster_kb": 78.3,
+   "steps": 5,
+   "play_seconds": 31,
+   "fps_playback": 4.8
+  },
+  {
+   "id": "eds-wds",
+   "load_ms_median": 2204,
+   "load_ms_all": [
+    2211,
+    2169,
+    2204
+   ],
+   "console_errors": 0,
+   "js_kb": 17.8,
+   "poster_kb": 99.1,
+   "steps": 5,
+   "play_seconds": 37,
+   "fps_playback": 12.5
+  },
+  {
+   "id": "ellipso",
+   "load_ms_median": 2328,
+   "load_ms_all": [
+    2328,
+    2454,
+    2097
+   ],
+   "console_errors": 0,
+   "js_kb": 17.6,
+   "poster_kb": 117.6,
+   "steps": 4,
+   "play_seconds": 31,
+   "fps_playback": 11.7
+  },
+  {
+   "id": "evap",
+   "load_ms_median": 2940,
+   "load_ms_all": [
+    2940,
+    2875,
+    3066
+   ],
+   "console_errors": 0,
+   "js_kb": 21.7,
+   "poster_kb": 97.1,
+   "steps": 5,
+   "play_seconds": 37,
+   "fps_playback": 9.7
+  },
+  {
+   "id": "fib",
+   "load_ms_median": 777,
+   "load_ms_all": [
+    817,
+    777,
+    770
+   ],
+   "console_errors": 0,
+   "js_kb": 17.1,
+   "poster_kb": 90.4,
+   "steps": 5,
+   "play_seconds": 38,
+   "fps_playback": 14.0
+  },
+  {
+   "id": "fourpp-hall",
+   "load_ms_median": 2226,
+   "load_ms_all": [
+    2226,
+    2170,
+    2270
+   ],
+   "console_errors": 0,
+   "js_kb": 15.4,
+   "poster_kb": 105.9,
+   "steps": 4,
+   "play_seconds": 31,
+   "fps_playback": 9.5
+  },
+  {
+   "id": "ftir",
+   "load_ms_median": 816,
+   "load_ms_all": [
+    803,
+    869,
+    816
+   ],
+   "console_errors": 0,
+   "js_kb": 13.1,
+   "poster_kb": 109.7,
+   "steps": 4,
+   "play_seconds": 29,
+   "fps_playback": 3.7
+  },
+  {
+   "id": "gaa-nanosheet",
+   "load_ms_median": 606,
+   "load_ms_all": [
+    617,
+    606,
+    588
+   ],
+   "console_errors": 0,
+   "js_kb": 17.1,
+   "poster_kb": 86.9,
+   "steps": 6,
+   "play_seconds": 52,
+   "fps_playback": 7.7
+  },
+  {
+   "id": "hbm-bonding",
+   "load_ms_median": 2152,
+   "load_ms_all": [
+    2158,
+    2144,
+    2152
+   ],
+   "console_errors": 0,
+   "js_kb": 16.7,
+   "poster_kb": 87.8,
+   "steps": 5,
+   "play_seconds": 31,
+   "fps_playback": 8.8
+  },
+  {
+   "id": "hybrid-metrology",
+   "load_ms_median": 655,
+   "load_ms_all": [
+    715,
+    621,
+    655
+   ],
+   "console_errors": 0,
+   "js_kb": 26.7,
+   "poster_kb": 105.3,
+   "steps": 6,
+   "play_seconds": 52,
+   "fps_playback": 17.7
+  },
+  {
+   "id": "icp",
+   "load_ms_median": 861,
+   "load_ms_all": [
+    842,
+    877,
+    861
+   ],
+   "console_errors": 0,
+   "js_kb": 21.3,
+   "poster_kb": 110.4,
+   "steps": 6,
+   "play_seconds": 41,
+   "fps_playback": 3.2
+  },
+  {
+   "id": "inline-metrology",
+   "load_ms_median": 813,
+   "load_ms_all": [
+    794,
+    813,
+    882
+   ],
+   "console_errors": 0,
+   "js_kb": 19.0,
+   "poster_kb": 111.7,
+   "steps": 5,
+   "play_seconds": 37,
+   "fps_playback": 4.6
+  },
+  {
+   "id": "litho",
+   "load_ms_median": 2935,
+   "load_ms_all": [
+    3028,
+    1819,
+    2935
+   ],
+   "console_errors": 0,
+   "js_kb": 21.6,
+   "poster_kb": 95.2,
+   "steps": 5,
+   "play_seconds": 38,
+   "fps_playback": 8.2
+  },
+  {
+   "id": "pecvd",
+   "load_ms_median": 2825,
+   "load_ms_all": [
+    2880,
+    2825,
+    2776
+   ],
+   "console_errors": 0,
+   "js_kb": 26.6,
+   "poster_kb": 96.8,
+   "steps": 4,
+   "play_seconds": 31,
+   "fps_playback": 7.8
+  },
+  {
+   "id": "raman",
+   "load_ms_median": 765,
+   "load_ms_all": [
+    736,
+    765,
+    795
+   ],
+   "console_errors": 0,
+   "js_kb": 14.1,
+   "poster_kb": 91.4,
+   "steps": 4,
+   "play_seconds": 29,
+   "fps_playback": 18.1
+  },
+  {
+   "id": "rie",
+   "load_ms_median": 2544,
+   "load_ms_all": [
+    2532,
+    2694,
+    2544
+   ],
+   "console_errors": 0,
+   "js_kb": 25.3,
+   "poster_kb": 103.2,
+   "steps": 4,
+   "play_seconds": 31,
+   "fps_playback": 6.8
+  },
+  {
+   "id": "sem",
+   "load_ms_median": 2670,
+   "load_ms_all": [
+    2902,
+    2618,
+    2670
+   ],
+   "console_errors": 0,
+   "js_kb": 27.4,
+   "poster_kb": 104.4,
+   "steps": 5,
+   "play_seconds": 38,
+   "fps_playback": 9.1
+  },
+  {
+   "id": "sims",
+   "load_ms_median": 931,
+   "load_ms_all": [
+    931,
+    870,
+    936
+   ],
+   "console_errors": 0,
+   "js_kb": 19.6,
+   "poster_kb": 94.5,
+   "steps": 6,
+   "play_seconds": 41,
+   "fps_playback": 12.1
+  },
+  {
+   "id": "solgel",
+   "load_ms_median": 2591,
+   "load_ms_all": [
+    2459,
+    2609,
+    2591
+   ],
+   "console_errors": 0,
+   "js_kb": 23.8,
+   "poster_kb": 90.4,
+   "steps": 5,
+   "play_seconds": 35,
+   "fps_playback": 8.7
+  },
+  {
+   "id": "sputter",
+   "load_ms_median": 2848,
+   "load_ms_all": [
+    3025,
+    2837,
+    2848
+   ],
+   "console_errors": 0,
+   "js_kb": 25.3,
+   "poster_kb": 94.6,
+   "steps": 4,
+   "play_seconds": 31,
+   "fps_playback": 8.9
+  },
+  {
+   "id": "tem",
+   "load_ms_median": 2518,
+   "load_ms_all": [
+    2547,
+    2518,
+    2466
+   ],
+   "console_errors": 0,
+   "js_kb": 19.5,
+   "poster_kb": 104.1,
+   "steps": 5,
+   "play_seconds": 37,
+   "fps_playback": 7.6
+  },
+  {
+   "id": "xps",
+   "load_ms_median": 3116,
+   "load_ms_all": [
+    3110,
+    3116,
+    3135
+   ],
+   "console_errors": 0,
+   "js_kb": 25.1,
+   "poster_kb": 117.3,
+   "steps": 5,
+   "play_seconds": 37,
+   "fps_playback": 7.0
+  },
+  {
+   "id": "xrd",
+   "load_ms_median": 2116,
+   "load_ms_all": [
+    2182,
+    2116,
+    2032
+   ],
+   "console_errors": 0,
+   "js_kb": 16.2,
+   "poster_kb": 96.4,
+   "steps": 4,
+   "play_seconds": 33,
+   "fps_playback": 10.0
+  },
+  {
+   "id": "xrf",
+   "load_ms_median": 2743,
+   "load_ms_all": [
+    2811,
+    2685,
+    2743
+   ],
+   "console_errors": 0,
+   "js_kb": 14.2,
+   "poster_kb": 84.3,
+   "steps": 4,
+   "play_seconds": 29,
+   "fps_playback": 9.2
+  },
+  {
+   "id": "xrr",
+   "load_ms_median": 2030,
+   "load_ms_all": [
+    2074,
+    2030,
+    1994
+   ],
+   "console_errors": 0,
+   "js_kb": 13.0,
+   "poster_kb": 88.4,
+   "steps": 4,
+   "play_seconds": 31,
+   "fps_playback": 11.3
+  }
+ ],
+ "summary": {
+  "load_ms_median": 2178.0,
+  "load_ms_max": 3116,
+  "fps_median": 9.0,
+  "fps_min": 3.2,
+  "fps_max": 18.1,
+  "scene_js_kb_total": 541.6,
+  "scene_js_kb_median": 18.4,
+  "steps_total": 132,
+  "console_errors_total": 0
+ },
+ "svg": {
+  "count": 9,
+  "kb_total": 234.8,
+  "overlaps_total": 0,
+  "figures": [
+   {
+    "id": "afm",
+    "kb": 16.6,
+    "overlaps": 0
+   },
+   {
+    "id": "ellipso",
+    "kb": 11.7,
+    "overlaps": 0
+   },
+   {
+    "id": "fib",
+    "kb": 32.2,
+    "overlaps": 0
+   },
+   {
+    "id": "fourpp-hall",
+    "kb": 12.1,
+    "overlaps": 0
+   },
+   {
+    "id": "inline-metrology",
+    "kb": 14.9,
+    "overlaps": 0
+   },
+   {
+    "id": "sem",
+    "kb": 55.3,
+    "overlaps": 0
+   },
+   {
+    "id": "tem",
+    "kb": 42.5,
+    "overlaps": 0
+   },
+   {
+    "id": "xrd",
+    "kb": 24.2,
+    "overlaps": 0
+   },
+   {
+    "id": "xrr",
+    "kb": 25.3,
+    "overlaps": 0
+   }
+  ]
+ }
+}
