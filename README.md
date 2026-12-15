@@ -32,6 +32,12 @@
 
 <p align="center"><img src="assets/flow.gif" alt="Add a scene in four steps: write the file, build index and poster, look, run the checks" width="88%"></p>
 
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+The same sputtering scene at its first step (left, no film yet) and its last step (right, oxide film grown), screenshots from headless Chromium. Regenerate with `python analysis/before_after.py`.
+
 ## 🤔 Why
 
 Textbook diagrams of a sputter chamber or a TEM column are flat, and the interesting part is *what happens in order*. Each scene here is one JavaScript file that builds a sectioned 3D model, labels the parts, and plays 4 to 6 short steps (for example TMA pulse, purge, H₂O pulse, purge). Everything runs from static files.
