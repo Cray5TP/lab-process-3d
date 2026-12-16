@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="공정 단계를 챔버 안에서 들여다봐요. 3D 장면 30개, 단계 132개, 콘솔 오류 0개." width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="공정 단계를 챔버 안에서 들여다봐요. 3D 장면 28개, 단계 132개, 콘솔 오류 0개." width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-191919?style=flat-square" alt="MIT"></a>
@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/tests-4_passing-00a888?style=flat-square" alt="테스트 4개 통과">
 </p>
 
-<h1 align="center">🧊 공정 단계와 실험 장비를 보여 주는<br>인터랙티브 3D 장면 30개, 단계 132개, 콘솔 오류 0개.</h1>
+<h1 align="center">🧊 공정 단계와 실험 장비를 보여 주는<br>인터랙티브 3D 장면 28개, 단계 132개, 콘솔 오류 0개.</h1>
 
 <h3 align="center">스퍼터링, ALD, PECVD, ICP-RIE, 리소그래피, XPS, SEM, TEM 등을 돌려 보고 단계별로 재생할 수 있는 three.js 단면 장면이에요. 움직이는 SVG 장비 그림 9개도 들어 있어요.<br>개수와 시간은 추정이 아니라 헤드리스 Chromium에서 직접 쟀어요.</h3>
 
@@ -21,11 +21,11 @@
 
 <p align="center"><a href="#-실행">🚀 실행</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-동작-방식">⚙️ 동작 방식</a> · <a href="README.md">🇺🇸 English</a></p>
 
-<p align="center"><img src="assets/results.png" alt="장면별 로딩 시간과 재생 fps" width="100%"></p>
+<p align="center"><img src="assets/results.ko.png" alt="장면별 로딩 시간과 재생 fps" width="100%"></p>
 
 <p align="center"><img src="assets/scene.gif" alt="ALD 장면의 네 단계를 실제 페이지에서 캡처한 GIF" width="70%"><br><sub><code>ald</code> 장면을 실제 페이지에서 캡처했어요: TMA 펄스, N₂ 퍼지, H₂O 펄스, N₂ 퍼지.</sub></p>
 
-<p align="center"><img src="assets/posters.png" alt="30개 장면의 포스터" width="100%"></p>
+<p align="center"><img src="assets/posters.png" alt="28개 장면의 포스터" width="100%"></p>
 
 > [!TIP]
 > 뷰어는 설치도 빌드도 필요 없어요. `python -m http.server -d web 8000` 을 실행하고 <http://localhost:8000/> 를 열어 카드를 누르거나, `view.html?scene=sputter` 로 바로 가세요.
@@ -34,7 +34,7 @@
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="전후 비교" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="전후 비교" width="100%"></p>
 
 같은 스퍼터링 장면의 첫 단계(왼쪽, 아직 박막 없음)와 마지막 단계(오른쪽, 산화물 박막이 쌓임)를 헤드리스 Chromium으로 찍은 화면이에요. `python analysis/before_after.py`로 다시 만들어요.
 
@@ -44,7 +44,7 @@
 
 | 무엇 | 어디 | 명령 |
 |---|---|---|
-| 3D 장면 30개 (증착·식각·패터닝·계측·분석) | `web/scenes/` | `python -m http.server -d web 8000` |
+| 3D 장면 28개 (증착·식각·패터닝·계측·분석) | `web/scenes/` | `python -m http.server -d web 8000` |
 | 포스터 썸네일이 있는 장면 목록 | `web/index.html` | `/` 열기 |
 | 움직이는 SVG 장비 그림 9개 + 겹침 검사기 | `equip_gen/` | `python equip_gen/run.py --out web/equip` |
 | 포스터 사진 (헤드리스 Chromium) | `tools/posters.py` | `python tools/posters.py [id ...]` |
@@ -83,10 +83,10 @@ python analysis/bench.py                    # analysis/results.json 다시 씀
 - **테스트:** 모든 장면이 콘솔 오류 없이 열리고, 다음 버튼을 누르면 단계가 넘어가고, 화면이 비지 않아요. 모든 SVG는 유효한 XML이고 한글이 남아 있지 않으며 겹침 검사를 통과해요.
 
 <table><tr>
-<td width="50%"><img src="assets/sizes.png" alt="그림 1 장면 코드 크기와 단계 수"><br><sub><b>그림 1</b> 장면 코드 총 541.6 KB, 장면당 중앙값 18.4 KB, 단계 132개.</sub></td>
-<td width="50%"><img src="assets/svg-xrr.png" alt="그림 2 XRR SVG"><br><sub><b>그림 2</b> 생성한 SVG 9개(합계 234.8 KB) 중 <code>xrr.svg</code>. 반사율 곡선은 손으로 그린 게 아니라 Parratt 식으로 계산했어요.</sub></td>
+<td width="50%"><img src="assets/sizes.ko.png" alt="그림 1 장면 코드 크기와 단계 수"><br><sub><b>그림 1</b> 장면 코드 총 541.6 KB, 장면당 중앙값 18.4 KB, 단계 132개.</sub></td>
+<td width="50%"><img src="assets/svg-xrr.ko.png" alt="그림 2 XRR SVG"><br><sub><b>그림 2</b> 생성한 SVG 9개(합계 234.8 KB) 중 <code>xrr.svg</code>. 반사율 곡선은 손으로 그린 게 아니라 Parratt 식으로 계산했어요.</sub></td>
 </tr><tr>
-<td><img src="assets/svg-sem.png" alt="그림 3 SEM SVG"><br><sub><b>그림 3</b> <code>sem.svg</code>. 빔·전자·주사가 CSS만으로 움직여요.</sub></td>
+<td><img src="assets/svg-sem.ko.png" alt="그림 3 SEM SVG"><br><sub><b>그림 3</b> <code>sem.svg</code>. 빔·전자·주사가 CSS만으로 움직여요.</sub></td>
 <td><img src="web/poster/xps.jpg" alt="그림 4 XPS 장면 포스터"><br><sub><b>그림 4</b> <code>xps</code> 장면 2단계(광전자 방출), <code>tools/posters.py</code> 로 렌더했어요.</sub></td>
 </tr></table>
 
