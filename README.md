@@ -32,6 +32,10 @@
 
 <p align="center"><img src="assets/flow.gif" alt="Add a scene in four steps: write the file, build index and poster, look, run the checks" width="88%"></p>
 
+## 🌱 New here?
+
+Chips and thin coatings are made inside sealed machines (vacuum chambers) where you can never look in, and textbook drawings of them are flat. This project gives you 28 small 3D models you can open in a web browser: spin them, slice them open, and press "next" to watch each step of the process happen in order (for example, one gas pulse, a purge, the next gas pulse). It also has 9 animated diagrams of measuring instruments. It suits students, teachers and new lab members who want to understand what a machine does before using it. These are teaching sketches, not exact simulators. The headline **28 scenes, 132 steps, 0 console errors** is a count of what exists and a check that every scene opens without error messages; **2.2 s** is how long a scene takes to appear.
+
 ## Before → After
 
 <p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
@@ -92,6 +96,8 @@ Measured on one machine on 2026-12-14: AMD Ryzen 9 7950X3D (32 threads), Windows
 <td><img src="web/poster/xps.jpg" alt="Fig. 4 XPS scene poster"><br><sub><b>Fig. 4</b> The <code>xps</code> scene at step 2 (photoelectron emission), rendered by <code>tools/posters.py</code>.</sub></td>
 </tr></table>
 
+**What good vs. bad looks like:** for load time, lower is better, and a couple of seconds is fine. These numbers were taken without a graphics card, so a normal computer should be faster. For frame rate (fps), higher is smoother: 30 or more feels fluid, below 10 looks choppy, and this run's median of 9 fps is a slow-computer figure, not what you will see. "0 console errors" and "0 text overlaps" are the good values; any other number would mean a broken scene or a cluttered diagram.
+
 ## ⚙️ How it works
 
 - **One file per scene.** `web/scenes/<id>.js` exports `{ title, spec, view, build(ctx) }`; `build` returns `steps` and an `update({step, k, ...})` that computes state from the step and its progress only, so rewinding works. `web/core.js` is the shared viewer (section plane, labels, step bar, theme, explode slider).
@@ -106,6 +112,34 @@ Measured on one machine on 2026-12-14: AMD Ryzen 9 7950X3D (32 threads), Windows
 - Only headless Chromium was tested, with software GL. Firefox, Safari, phones and real GPUs were not measured.
 - `file://` does not work (ES modules). Scenes with many labels get crowded on narrow screens; below 640 px they switch to numbered badges.
 - Sample materials are generic (Si wafer, SiO₂, an oxide film, glass); numbers in the captions come from textbooks and tool documentation and were not re-checked against primary sources one by one.
+
+## 📖 Words used here
+
+- **Process step / chamber / vacuum**: a process step is one stage in making a chip or coating. A chamber is the sealed box where it happens, often with the air pumped out (a vacuum).
+- **Thin film / wafer / oxide / substrate**: a coating a few nanometres to micrometres thick; the thin round slice of silicon chips are made on; a compound with oxygen such as SiO₂ (like glass); and the surface being coated.
+- **Deposition**: adding a thin layer onto a surface. **Etch**: removing material. **Patterning**: shaping where material stays or goes.
+- **Sputtering**: knocking atoms off a solid "target" with energetic gas ions so they land as a coating. **Evaporation (evap)**: heating a material until its vapour coats the surface.
+- **ALD (atomic layer deposition)**: building a coating one atom-thick layer at a time by alternating gases (for example TMA and H₂O) with cleaning "purge" steps in between.
+- **TMA / purge / pulse**: TMA is a gas used for aluminium oxide coatings; a pulse is a short burst of a gas; a purge flushes the chamber with inert nitrogen (N₂).
+- **PECVD**: depositing a film from gases with the help of a plasma (an electrically energised gas) at lower temperature.
+- **RIE / ICP-RIE**: etching with a plasma that both reacts with and bombards the surface; ICP is a stronger plasma source.
+- **Lithography (litho)**: using light to print a pattern onto a coated wafer, like a stencil.
+- **Metrology**: measuring things on the wafer, such as thickness.
+- **Analysis / characterization instruments**: **XPS** (reads which elements and bonds are on a surface by the electrons X-rays knock out), **AES** (the same idea using Auger electrons), **SIMS** (peels off ions to read composition by depth), **SEM / TEM** (electron microscopes, one for surfaces and one that shines through very thin samples), **AFM** (a tiny needle feels the surface height), **EDS/WDS** (identify elements from X-rays inside an electron microscope), **XRD / XRR / XRF** (X-rays reveal crystal structure, film thickness and roughness, and which elements are present), **Raman / FTIR** (light shows molecular bonds), **ellipsometry** (reads film thickness from changes in reflected light), **FIB** (a focused ion beam that cuts tiny cross-sections), **contact angle** (how a water drop sits on a surface), **four-point probe / Hall** (measures electrical resistance and carriers).
+- **Sol-gel**: making a coating from a liquid that turns into a gel and then a solid.
+- **GAA nanosheet / HBM bonding / hybrid metrology**: a modern transistor design, stacked memory chips joined together, and combining several measurement methods.
+- **Parratt / Bragg**: textbook formulas for how X-rays reflect from layers and diffract from crystals; used to compute some curves here.
+- **Cross-section / exploded view**: a slice through a model to see inside, and a view where parts are pulled apart.
+- **three.js / WebGL / software GL (SwiftShader)**: a library for drawing 3D in a web page; the browser feature behind it; and a way of drawing 3D on the main processor with no graphics card.
+- **ES module / import map / static server**: a modern way to split JavaScript into files, the list that says where each file is, and a simple web server that only hands out files. Browsers do not allow ES modules from `file://`, so a server is needed.
+- **Headless Chromium / Playwright**: Chrome's engine running with no window, and the tool that controls it for testing.
+- **SVG / CSS animation**: a drawing format made of text, and movement added with the page's style rules.
+- **Console error**: an error message a web page writes to the browser's hidden log.
+- **fps / `requestAnimationFrame`**: frames per second, and the browser call that draws each frame.
+- **Median**: the middle result when all are sorted.
+- **Poster**: a still picture of a scene, shown first so the 3D loads only when you click.
+- **Claude Code skill**: a folder of instructions that teaches the AI coding assistant how to add a new scene.
+- **unittest**: Python's built-in testing tool.
 
 ## ⭐ If this helped
 
